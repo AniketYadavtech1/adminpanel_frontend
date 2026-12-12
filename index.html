@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NodeBook Admin Panel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+</head>
+<body>
+  <!-- Root Mount Point -->
+  <div id="app"></div>
+
+  <!-- Modal Portal -->
+  <div id="modal-root"></div>
+
+  <!-- Toast Portal -->
+  <div id="toast-root" class="toast-container" aria-live="polite"></div>
+
+  <!-- Core Config & Utilities -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/utils/format.js"></script>
+  <script defer src="js/utils/icons.js"></script>
+  <script defer src="js/utils/ui.js"></script>
+
+  <!-- State & API Layer -->
+  <script defer src="js/state/store.js"></script>
+  <script defer src="js/api/client.js"></script>
+  <script defer src="js/api/endpoints.js"></script>
+
+  <!-- Views -->
+  <script defer src="js/views/login.js"></script>
+  <script defer src="js/views/dashboard.js"></script>
+  <script defer src="js/views/users.js"></script>
+  <script defer src="js/views/notes.js"></script>
+  <script defer src="js/views/admins.js"></script>
+  <script defer src="js/views/profile.js"></script>
+  <script defer src="js/views/health.js"></script>
+
+  <!-- Application Bootstrap & Router -->
+  <script defer src="js/app.js"></script>
+</body>
+</html>
