@@ -17,6 +17,8 @@
         baseUrl: 'http://localhost:6000',
       },
     },
+
+    // cmd
     DEFAULT_BASE_URL: 'https://nodebook-admin-panel-api.onrender.com',
     REQUEST_TIMEOUT_MS: 25000,
     STORAGE_KEYS: {
